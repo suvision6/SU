@@ -1,0 +1,40 @@
+{
+  "release_date": "2026-12-12",
+  "skills": [
+    {
+      "name": "su-art",
+      "version": "1.0.0",
+      "file_count": 4,
+      "skill_md_sha256_12": "c8a1151a75fd",
+      "zip": "su-art_v1.0.0.zip"
+    },
+    {
+      "name": "su-storyboard",
+      "version": "4.1.0",
+      "file_count": 15,
+      "skill_md_sha256_12": "b4d434d33165",
+      "zip": "su-storyboard_v4.1.0.zip"
+    },
+    {
+      "name": "su-image9",
+      "version": "2.5.0",
+      "file_count": 20,
+      "skill_md_sha256_12": "9d37a20dcd3f",
+      "zip": "su-image9_v2.5.0.zip"
+    },
+    {
+      "name": "su-previs",
+      "version": "1.2.0",
+      "file_count": 3,
+      "skill_md_sha256_12": "cbabfc5071ba",
+      "zip": "su-previs_v1.2.0.zip"
+    },
+    {
+      "name": "su-prompt",
+      "version": "2.8.0",
+      "file_count": 3,
+      "skill_md_sha256_12": "fc25a105077b",
+      "zip": "su-prompt_v2.8.0.zip"
+    }
+  ]
+}
